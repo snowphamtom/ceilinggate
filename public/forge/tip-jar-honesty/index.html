@@ -24,7 +24,7 @@
     .card.refuse { border-color: #d64545; background: rgba(214,69,69,0.12); }
     .chip { display: inline-block; margin-top: 0.35rem; padding: 0.2rem 0.5rem;
       border-radius: 6px; border: 1px solid #3a4f6f; color: #9ec5ff; font-family: ui-monospace, monospace; font-size: 0.8rem; }
-    .plain { margin: 0.65rem 0 0; font-size: 0.95rem; line-height: 1.4; }
+    .plain { margin: 0.65rem 0 0; font-size: 0.95rem; }
     .delta { font-family: ui-monospace, monospace; font-size: 1.1rem; margin-top: 0.35rem; }
     a { color: #9ec5ff; }
   </style>
@@ -32,7 +32,7 @@
 <body>
   <span class="badge">BETTER-THAN-PARENT · NEVER NEED ACCESS · NO COSTUME</span>
   <h1>Tip Jar Honesty</h1>
-  <p class="lede">Two money fields only — claimed tip vs receipt total. Instant GRANT/REFUSE + plain English + mask. Narrower and clearer than the parent multi-line ship board.</p>
+  <p class="lede">Two money fields — claimed tip vs receipt total. Live GRANT/REFUSE + Δ + plain English. Clearer than parent multi-line board on this claim.</p>
   <label>Claimed tip ($)<input id="tip" type="number" step="0.01" value="5.00" /></label>
   <label>Receipt total ($)<input id="total" type="number" step="0.01" value="42.50" /></label>
   <div class="row">
@@ -81,7 +81,7 @@
     };
     document.getElementById("run").onclick = () => show(...read());
     ["tip","total"].forEach((id) => document.getElementById(id).addEventListener("input", () => show(...read())));
-    show(...read()); // live on open — never ask
+    show(...read());
   </script>
 </body>
 </html>
