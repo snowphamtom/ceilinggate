@@ -1,7 +1,7 @@
-# Lesson card — 2455be0
+# Lesson card — 0eceb85
 
 1. What changed
-Residual-honest status polish (2026-11-08): measured readiness table
+Stop tracking SECRETS.md .env.agentmail (kept locally, now gitignored)
 
 2. Where a human taps it
 https://quirky-rhinoceros-204.convex.site/
