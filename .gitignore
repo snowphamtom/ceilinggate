@@ -30,3 +30,4 @@ dist-ssr
 *.pem
 .agentmail*
 .env.agentmail
+SECRETS.md
