@@ -1,7 +1,7 @@
-# Lesson card — 0eceb85
+# Lesson card — 741781f
 
 1. What changed
-Stop tracking SECRETS.md .env.agentmail (kept locally, now gitignored)
+docs(agents): add AGENTS.md with verified commands; credits (coil n=11 lane 3)
 
 2. Where a human taps it
 https://quirky-rhinoceros-204.convex.site/
