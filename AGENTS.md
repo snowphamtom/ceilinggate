@@ -8,7 +8,7 @@ CeilingGate checks a money claim against a public receipt and returns GRANT or R
 
 ## Authority
 - `README.md` holds the product rule and the live URLs. `STATUS.md` and `BLOCKERS.md` hold current state. Read them there instead of copying them here.
-- Other automations deploy this repo. A push to `master` runs `convex-deploy` and `lesson-card`. The static site is served from the `gh-pages` branch. Don't push to `gh-pages`, and don't edit workflows or build config unless the task says so.
+- Other automations deploy this repo. A push to `master` runs `lesson-card`. It also runs `convex-deploy` when that workflow is enabled (it was manually disabled as of 2026-12-15). The static site is served from the `gh-pages` branch. Don't push to `gh-pages`, and don't edit workflows or build config unless the task says so.
 - If a subfolder gets its own `AGENTS.md`, read it as well (closest file wins).
 
 ## Commands (Node 24, npm 11)
