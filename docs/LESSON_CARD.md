@@ -1,7 +1,7 @@
-# Lesson card — 741781f
+# Lesson card — 0a87055
 
 1. What changed
-docs(agents): add AGENTS.md with verified commands; credits (coil n=11 lane 3)
+docs(agents): note convex-deploy is currently disabled
 
 2. Where a human taps it
 https://quirky-rhinoceros-204.convex.site/
