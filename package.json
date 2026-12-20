@@ -26,7 +26,7 @@
     "@convex-dev/static-hosting": "^0.2.1",
     "@firecrawl/firecrawl-convex": "^0.1.1",
     "agentmail": "^0.5.23",
-    "convex": "^1.45.0",
+    "convex": "^1.51.2",
     "mime-types": "^3.0.2",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
