@@ -1,7 +1,7 @@
-# Lesson card — 0a87055
+# Lesson card — e0b6992
 
 1. What changed
-docs(agents): note convex-deploy is currently disabled
+Merge pull request #17 from snowphamtom/claude/project-thread-fcmn3k
 
 2. Where a human taps it
 https://quirky-rhinoceros-204.convex.site/
