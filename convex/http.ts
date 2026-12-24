@@ -132,7 +132,7 @@ http.route({
   }),
 });
 
-function contentTypeFor(path: string, stored: string) {
+function contentTypeFor(path: string, stored?: string) {
   if (path.endsWith(".m3u8")) return "application/vnd.apple.mpegurl";
   if (path.endsWith(".m4s")) return "video/iso.segment";
   if (path.endsWith(".ts")) return "video/mp2t";
